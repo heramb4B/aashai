@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us – Aashai Girls PG, Shivaji Nagar, Pune</title>
+    <meta
+      name="description"
+      content="Learn about Aashai Girls PG — our story, values, and commitment to providing safe, comfortable PG accommodation for girls in Pune."
+    />
+    <meta property="og:title" content="About Aashai Girls PG" />
+    <meta
+      property="og:description"
+      content="A safe, comfortable home for girls and working women in Shivaji Nagar, Pune."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      :root {
+        --primary: #c2185b;
+        --primary-dark: #880e4f;
+        --secondary: #f5e6ca;
+      }
+      * {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        background: #fafafa;
+        color: #2d2d2d;
+      }
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: "Playfair Display", serif;
+      }
+
+      .nav-link {
+        position: relative;
+      }
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        bottom: -2px;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background: var(--primary);
+        transition: 0.3s;
+      }
+      .nav-link:hover::after,
+      .nav-link.active::after {
+        width: 100%;
+      }
+
+      .page-hero {
+        background: linear-gradient(
+            135deg,
+            rgba(136, 14, 79, 0.92),
+            rgba(194, 24, 91, 0.85)
+          ),
+          url("https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=1920&q=80")
+            center/cover;
+      }
+
+      .card-hover {
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+      .card-hover:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px rgba(194, 24, 91, 0.15);
+      }
+
+      .section-tag {
+        font-family: "Inter", sans-serif;
+        font-size: 0.75rem;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: var(--primary);
+        font-weight: 600;
+      }
+
+      .whatsapp-float {
+        position: fixed;
+        bottom: 24px;
+        right: 24px;
+        z-index: 999;
+        background: #25d366;
+        color: white;
+        border-radius: 50%;
+        width: 58px;
+        height: 58px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.6rem;
+        box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
+        transition: transform 0.3s;
+      }
+      .whatsapp-float:hover {
+        transform: scale(1.1);
+      }
+      .back-top {
+        position: fixed;
+        bottom: 90px;
+        right: 24px;
+        z-index: 999;
+        background: var(--primary);
+        color: white;
+        border-radius: 50%;
+        width: 42px;
+        height: 42px;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        font-size: 1rem;
+        box-shadow: 0 4px 15px rgba(194, 24, 91, 0.4);
+        cursor: pointer;
+        transition: transform 0.3s;
+      }
+      .back-top:hover {
+        transform: scale(1.1);
+      }
+      .back-top.show {
+        display: flex;
+      }
+      .navbar-scrolled {
+        background: rgba(255, 255, 255, 0.97) !important;
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav
+      id="navbar"
+      class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4 px-6 lg:px-12"
+      style="
+        background: rgba(255, 255, 255, 0.97);
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+      "
+    >
+      <div class="max-w-7xl mx-auto flex items-center justify-between">
+        <a href="index.html" class="flex items-center gap-2">
+          <div
+            class="w-10 h-10 rounded-xl flex items-center justify-center"
+            style="background: linear-gradient(135deg, #880e4f, #c2185b)"
+          >
+            <i class="fas fa-home text-white text-sm"></i>
+          </div>
+          <div>
+            <span
+              class="font-bold text-xl"
+              style="font-family: 'Playfair Display', serif; color: #880e4f"
+              >Aashai</span
+            >
+            <span
+              class="text-xs block leading-none"
+              style="color: #c2185b; font-weight: 500"
+              >Girls PG</span
+            >
+          </div>
+        </a>
+        <div class="hidden lg:flex items-center gap-8">
+          <a
+            href="index.html"
+            class="nav-link text-sm font-medium text-gray-600 hover:text-pink-700 transition-colors"
+            >Home</a
+          >
+          <a
+            href="about.html"
+            class="nav-link active text-sm font-medium transition-colors"
+            style="color: #880e4f"
+            >About</a
+          >
+          <a
+            href="gallery.html"
+            class="nav-link text-sm font-medium text-gray-600 hover:text-pink-700 transition-colors"
+            >Gallery</a
+          >
+          <a
+            href="testimonials.html"
+            class="nav-link text-sm font-medium text-gray-600 hover:text-pink-700 transition-colors"
+            >Testimonials</a
+          >
+          <a
+            href="contact.html"
+            class="nav-link text-sm font-medium text-gray-600 hover:text-pink-700 transition-colors"
+            >Contact</a
+          >
+          <a
+            href="contact.html"
+            class="px-5 py-2.5 rounded-full text-sm font-semibold text-white transition-all hover:scale-105"
+            style="
+              background: linear-gradient(135deg, #880e4f, #c2185b);
+              box-shadow: 0 4px 15px rgba(194, 24, 91, 0.35);
+            "
+            >Book a Visit</a
+          >
+        </div>
+        <button id="menuBtn" class="lg:hidden text-gray-700 text-xl">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+      <div
+        id="mobileMenu"
+        class="hidden lg:hidden mt-4 pb-4 border-t border-gray-100"
+      >
+        <div class="flex flex-col gap-3 pt-4">
+          <a href="index.html" class="text-sm font-medium text-gray-700 px-2"
+            >Home</a
+          >
+          <a
+            href="about.html"
+            class="text-sm font-medium px-2"
+            style="color: #880e4f"
+            >About</a
+          >
+          <a href="gallery.html" class="text-sm font-medium text-gray-700 px-2"
+            >Gallery</a
+          >
+          <a
+            href="testimonials.html"
+            class="text-sm font-medium text-gray-700 px-2"
+            >Testimonials</a
+          >
+          <a href="contact.html" class="text-sm font-medium text-gray-700 px-2"
+            >Contact</a
+          >
+          <a
+            href="contact.html"
+            class="mt-2 px-5 py-2.5 rounded-full text-sm font-semibold text-center text-white"
+            style="background: linear-gradient(135deg, #880e4f, #c2185b)"
+            >Book a Visit</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <header class="page-hero pt-32 pb-20 px-6 text-center">
+      <p
+        class="text-pink-200 text-sm font-medium tracking-widest uppercase mb-3"
+      >
+        Know Us Better
+      </p>
+      <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">
+        About Aashai Girls PG
+      </h1>
+      <p class="text-pink-100 text-lg max-w-xl mx-auto">
+        Dedicated to creating a safe, comfortable, and affordable home for women
+        in Pune
+      </p>
+    </header>
+
+    <main>
+      <!-- OUR STORY -->
+      <section class="py-20 px-6">
+        <div class="max-w-5xl mx-auto">
+          <div class="text-center mb-14" data-aos="fade-up">
+            <p class="section-tag mb-3">Our Story</p>
+            <h2 class="text-3xl md:text-4xl font-bold" style="color: #880e4f">
+              Built with Care, For Girls Like You
+            </h2>
+          </div>
+          <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right">
+              <p class="text-gray-600 leading-relaxed mb-5">
+                Aashai Girls PG was founded with a simple but powerful vision —
+                to provide a home where girls can thrive. Whether you're a
+                student stepping into college life for the first time or a
+                working woman building your career in Pune, we understand the
+                importance of feeling safe and settled.
+              </p>
+              <p class="text-gray-600 leading-relaxed mb-5">
+                Located in the heart of Shivaji Nagar, our PG combines a prime
+                location with carefully curated amenities. We believe that when
+                a girl has a safe roof over her head and the comforts of home
+                around her, she can achieve anything.
+              </p>
+              <p class="text-gray-600 leading-relaxed">
+                Over the years, Aashai has become a community — a place where
+                residents form friendships, support each other, and create
+                memories that last a lifetime.
+              </p>
+            </div>
+            <div data-aos="fade-left">
+              <div
+                class="rounded-3xl p-8"
+                style="
+                  background: linear-gradient(135deg, #fff0f5, #f5e6ca);
+                  border: 1px solid #f8d7e8;
+                "
+              >
+                <div class="grid grid-cols-2 gap-5">
+                  <div class="text-center p-4 rounded-2xl bg-white">
+                    <p
+                      class="text-3xl font-bold"
+                      style="
+                        color: #880e4f;
+                        font-family: 'Playfair Display', serif;
+                      "
+                    >
+                      100+
+                    </p>
+                    <p class="text-xs text-gray-500 mt-1">Happy Residents</p>
+                  </div>
+                  <div class="text-center p-4 rounded-2xl bg-white">
+                    <p
+                      class="text-3xl font-bold"
+                      style="
+                        color: #880e4f;
+                        font-family: 'Playfair Display', serif;
+                      "
+                    >
+                      24×7
+                    </p>
+                    <p class="text-xs text-gray-500 mt-1">Security & Support</p>
+                  </div>
+                  <div class="text-center p-4 rounded-2xl bg-white">
+                    <p
+                      class="text-3xl font-bold"
+                      style="
+                        color: #880e4f;
+                        font-family: 'Playfair Display', serif;
+                      "
+                    >
+                      12+
+                    </p>
+                    <p class="text-xs text-gray-500 mt-1">Amenities Provided</p>
+                  </div>
+                  <div class="text-center p-4 rounded-2xl bg-white">
+                    <p
+                      class="text-3xl font-bold"
+                      style="
+                        color: #880e4f;
+                        font-family: 'Playfair Display', serif;
+                      "
+                    >
+                      5★
+                    </p>
+                    <p class="text-xs text-gray-500 mt-1">Average Rating</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHY CHOOSE US -->
+      <section class="py-20 px-6" style="background: #fff5f8">
+        <div class="max-w-6xl mx-auto">
+          <div class="text-center mb-14" data-aos="fade-up">
+            <p class="section-tag mb-3">Why Choose Us</p>
+            <h2 class="text-3xl md:text-4xl font-bold" style="color: #880e4f">
+              What Sets Aashai Apart
+            </h2>
+          </div>
+          <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div
+              class="card-hover rounded-2xl p-7 text-center"
+              style="
+                background: white;
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+              "
+              data-aos="fade-up"
+            >
+              <div
+                class="w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4"
+                style="background: linear-gradient(135deg, #fff0f5, #ffe4ef)"
+              >
+                <i
+                  class="fas fa-shield-alt text-2xl"
+                  style="color: #c2185b"
+                ></i>
+              </div>
+              <h3 class="font-bold text-gray-800 mb-2">Safety First</h3>
+              <p class="text-sm text-gray-500 leading-relaxed">
+                24×7 security, CCTV surveillance, gated entry, and strict
+                visitor policies to keep residents safe at all times.
+              </p>
+            </div>
+            <div
+              class="card-hover rounded-2xl p-7 text-center"
+              style="
+                background: white;
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+              "
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <div
+                class="w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4"
+                style="background: linear-gradient(135deg, #fff0f5, #ffe4ef)"
+              >
+                <i
+                  class="fas fa-map-marker-alt text-2xl"
+                  style="color: #c2185b"
+                ></i>
+              </div>
+              <h3 class="font-bold text-gray-800 mb-2">Prime Location</h3>
+              <p class="text-sm text-gray-500 leading-relaxed">
+                Situated in Shivaji Nagar — just minutes from colleges, the
+                metro, railways, and the bustling JM & FC Roads.
+              </p>
+            </div>
+            <div
+              class="card-hover rounded-2xl p-7 text-center"
+              style="
+                background: white;
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+              "
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              <div
+                class="w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4"
+                style="background: linear-gradient(135deg, #fff0f5, #ffe4ef)"
+              >
+                <i class="fas fa-heart text-2xl" style="color: #c2185b"></i>
+              </div>
+              <h3 class="font-bold text-gray-800 mb-2">Home-Like Comfort</h3>
+              <p class="text-sm text-gray-500 leading-relaxed">
+                Fully furnished rooms, a clean kitchen, regular housekeeping,
+                and a warm community atmosphere.
+              </p>
+            </div>
+            <div
+              class="card-hover rounded-2xl p-7 text-center"
+              style="
+                background: white;
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+              "
+              data-aos="fade-up"
+              data-aos-delay="300"
+            >
+              <div
+                class="w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4"
+                style="background: linear-gradient(135deg, #fff0f5, #ffe4ef)"
+              >
+                <i class="fas fa-tag text-2xl" style="color: #c2185b"></i>
+              </div>
+              <h3 class="font-bold text-gray-800 mb-2">Affordable Living</h3>
+              <p class="text-sm text-gray-500 leading-relaxed">
+                Competitive pricing with flexible room options — single, double,
+                and triple sharing — to suit every budget.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHO WE WELCOME -->
+      <section class="py-20 px-6">
+        <div class="max-w-5xl mx-auto">
+          <div class="text-center mb-14" data-aos="fade-up">
+            <p class="section-tag mb-3">Who We Welcome</p>
+            <h2 class="text-3xl md:text-4xl font-bold" style="color: #880e4f">
+              Our Doors Are Open For You
+            </h2>
+          </div>
+          <div class="grid md:grid-cols-3 gap-6">
+            <div
+              class="rounded-2xl p-7"
+              style="
+                background: linear-gradient(135deg, #fff0f5, #f5e6ca);
+                border: 1px solid #f8d7e8;
+              "
+              data-aos="fade-up"
+            >
+              <i
+                class="fas fa-graduation-cap text-3xl mb-4"
+                style="color: #c2185b"
+              ></i>
+              <h3 class="font-bold text-gray-800 text-lg mb-2">Students</h3>
+              <p class="text-sm text-gray-600 leading-relaxed">
+                College and university students who need a safe, study-friendly
+                environment close to their campus.
+              </p>
+            </div>
+            <div
+              class="rounded-2xl p-7"
+              style="
+                background: linear-gradient(135deg, #fff0f5, #f5e6ca);
+                border: 1px solid #f8d7e8;
+              "
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <i
+                class="fas fa-briefcase text-3xl mb-4"
+                style="color: #c2185b"
+              ></i>
+              <h3 class="font-bold text-gray-800 text-lg mb-2">
+                Working Women
+              </h3>
+              <p class="text-sm text-gray-600 leading-relaxed">
+                Professionals and career women who need a comfortable, secure
+                place to rest after a long day at work.
+              </p>
+            </div>
+            <div
+              class="rounded-2xl p-7"
+              style="
+                background: linear-gradient(135deg, #fff0f5, #f5e6ca);
+                border: 1px solid #f8d7e8;
+              "
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              <i
+                class="fas fa-map-signs text-3xl mb-4"
+                style="color: #c2185b"
+              ></i>
+              <h3 class="font-bold text-gray-800 text-lg mb-2">New to Pune</h3>
+              <p class="text-sm text-gray-600 leading-relaxed">
+                Girls relocating to Pune who want a trustworthy place to settle
+                in while they get familiar with the city.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VISION STATEMENT -->
+      <section class="py-20 px-6" data-aos="fade-up">
+        <div
+          class="max-w-4xl mx-auto text-center rounded-3xl py-16 px-8"
+          style="
+            background: linear-gradient(135deg, #880e4f, #c2185b);
+            box-shadow: 0 20px 60px rgba(194, 24, 91, 0.25);
+          "
+        >
+          <i class="fas fa-quote-left text-4xl text-white opacity-30 mb-6"></i>
+          <p
+            class="text-2xl md:text-3xl text-white font-medium leading-relaxed"
+            style="font-family: 'Playfair Display', serif; font-style: italic"
+          >
+            "Our vision is to be Pune's most trusted home for girls — a place
+            where every resident feels safe, valued, and empowered to reach her
+            fullest potential."
+          </p>
+          <div class="mt-8 flex items-center justify-center gap-3">
+            <div class="w-10 h-0.5 bg-pink-200 opacity-60"></div>
+            <span class="text-pink-100 text-sm font-medium"
+              >Aashai Girls PG</span
+            >
+            <div class="w-10 h-0.5 bg-pink-200 opacity-60"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer style="background: #1a0a10; color: #e0c0cc" class="pt-14 pb-6 px-6">
+      <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10 mb-10">
+        <div>
+          <div class="flex items-center gap-2 mb-4">
+            <div
+              class="w-9 h-9 rounded-lg flex items-center justify-center"
+              style="background: linear-gradient(135deg, #880e4f, #c2185b)"
+            >
+              <i class="fas fa-home text-white text-sm"></i>
+            </div>
+            <span
+              class="font-bold text-lg text-white"
+              style="font-family: 'Playfair Display', serif"
+              >Aashai Girls PG</span
+            >
+          </div>
+          <p class="text-sm leading-relaxed opacity-70">
+            Safe, comfortable, and affordable PG for girls in Shivaji Nagar,
+            Pune.
+          </p>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-4">Quick Links</h4>
+          <div class="flex flex-col gap-2 text-sm opacity-70">
+            <a href="index.html" class="hover:opacity-100 transition-opacity"
+              >Home</a
+            >
+            <a href="about.html" class="hover:opacity-100 transition-opacity"
+              >About Us</a
+            >
+            <a href="gallery.html" class="hover:opacity-100 transition-opacity"
+              >Gallery</a
+            >
+            <a
+              href="testimonials.html"
+              class="hover:opacity-100 transition-opacity"
+              >Testimonials</a
+            >
+            <a href="contact.html" class="hover:opacity-100 transition-opacity"
+              >Contact</a
+            >
+          </div>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-4">Contact Info</h4>
+          <div class="flex flex-col gap-3 text-sm opacity-70">
+            <p>
+              <i class="fas fa-map-marker-alt mr-2" style="color: #c2185b"></i
+              >Rama Ganesh Apartments, Revenue Colony, Shivaji Nagar, Pune –
+              411005
+            </p>
+            <p>
+              <i class="fas fa-phone mr-2" style="color: #c2185b"></i>+91 XXXXX
+              XXXXX
+            </p>
+            <p>
+              <i class="fas fa-envelope mr-2" style="color: #c2185b"></i
+              >info@aashaipg.com
+            </p>
+          </div>
+        </div>
+      </div>
+      <div
+        class="border-t pt-6 text-center text-sm opacity-50"
+        style="border-color: rgba(255, 255, 255, 0.1)"
+      >
+        &copy; 2025 Aashai Girls PG. All Rights Reserved.
+      </div>
+    </footer>
+
+    <a
+      href="https://wa.me/91XXXXXXXXXX"
+      target="_blank"
+      class="whatsapp-float"
+      title="Chat on WhatsApp"
+    >
+      <i class="fab fa-whatsapp"></i>
+    </a>
+    <button
+      class="back-top"
+      id="backTop"
+      title="Back to top"
+      onclick="window.scrollTo({top:0,behavior:'smooth'})"
+    >
+      <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({ duration: 800, once: true, offset: 80 });
+      document.getElementById("menuBtn").addEventListener("click", () => {
+        document.getElementById("mobileMenu").classList.toggle("hidden");
+      });
+      window.addEventListener("scroll", () => {
+        document
+          .getElementById("backTop")
+          .classList.toggle("show", window.scrollY > 400);
+      });
+    </script>
+  </body>
+</html>

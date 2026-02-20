@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Testimonials – Aashai Girls PG, Shivaji Nagar, Pune</title>
+    <meta
+      name="description"
+      content="Read reviews from our happy residents at Aashai Girls PG — see why girls love staying with us in Shivaji Nagar, Pune."
+    />
+    <meta
+      property="og:title"
+      content="What Our Residents Say – Aashai Girls PG"
+    />
+    <meta
+      property="og:description"
+      content="Real testimonials from students and working women at Aashai Girls PG, Pune."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      :root {
+        --primary: #c2185b;
+        --primary-dark: #880e4f;
+      }
+      * {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        background: #fafafa;
+        color: #2d2d2d;
+      }
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: "Playfair Display", serif;
+      }
+
+      .nav-link {
+        position: relative;
+      }
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        bottom: -2px;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background: var(--primary);
+        transition: 0.3s;
+      }
+      .nav-link:hover::after,
+      .nav-link.active::after {
+        width: 100%;
+      }
+
+      .page-hero {
+        background: linear-gradient(
+            135deg,
+            rgba(136, 14, 79, 0.92),
+            rgba(194, 24, 91, 0.85)
+          ),
+          url("https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=1920&q=80")
+            center/cover;
+      }
+
+      .swiper-pagination-bullet {
+        background: #c2185b;
+      }
+      .swiper-pagination-bullet-active {
+        background: #880e4f;
+      }
+      .swiper-button-next,
+      .swiper-button-prev {
+        color: #c2185b !important;
+      }
+
+      .star-row {
+        color: #f5a623;
+      }
+
+      .testimonial-card {
+        border-top: 3px solid var(--primary);
+      }
+
+      .whatsapp-float {
+        position: fixed;
+        bottom: 24px;
+        right: 24px;
+        z-index: 999;
+        background: #25d366;
+        color: white;
+        border-radius: 50%;
+        width: 58px;
+        height: 58px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.6rem;
+        box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
+        transition: transform 0.3s;
+      }
+      .whatsapp-float:hover {
+        transform: scale(1.1);
+      }
+      .back-top {
+        position: fixed;
+        bottom: 90px;
+        right: 24px;
+        z-index: 999;
+        background: var(--primary);
+        color: white;
+        border-radius: 50%;
+        width: 42px;
+        height: 42px;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+      }
+      .back-top.show {
+        display: flex;
+      }
+      .section-tag {
+        font-size: 0.75rem;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: var(--primary);
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav
+      class="fixed top-0 left-0 right-0 z-50 py-4 px-6 lg:px-12"
+      style="
+        background: rgba(255, 255, 255, 0.97);
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+      "
+    >
+      <div class="max-w-7xl mx-auto flex items-center justify-between">
+        <a href="index.html" class="flex items-center gap-2">
+          <div
+            class="w-10 h-10 rounded-xl flex items-center justify-center"
+            style="background: linear-gradient(135deg, #880e4f, #c2185b)"
+          >
+            <i class="fas fa-home text-white text-sm"></i>
+          </div>
+          <div>
+            <span
+              class="font-bold text-xl"
+              style="font-family: 'Playfair Display', serif; color: #880e4f"
+              >Aashai</span
+            >
+            <span
+              class="text-xs block leading-none"
+              style="color: #c2185b; font-weight: 500"
+              >Girls PG</span
+            >
+          </div>
+        </a>
+        <div class="hidden lg:flex items-center gap-8">
+          <a
+            href="index.html"
+            class="nav-link text-sm font-medium text-gray-600"
+            >Home</a
+          >
+          <a
+            href="about.html"
+            class="nav-link text-sm font-medium text-gray-600"
+            >About</a
+          >
+          <a
+            href="gallery.html"
+            class="nav-link text-sm font-medium text-gray-600"
+            >Gallery</a
+          >
+          <a
+            href="testimonials.html"
+            class="nav-link active text-sm font-medium"
+            style="color: #880e4f"
+            >Testimonials</a
+          >
+          <a
+            href="contact.html"
+            class="nav-link text-sm font-medium text-gray-600"
+            >Contact</a
+          >
+          <a
+            href="contact.html"
+            class="px-5 py-2.5 rounded-full text-sm font-semibold text-white"
+            style="
+              background: linear-gradient(135deg, #880e4f, #c2185b);
+              box-shadow: 0 4px 15px rgba(194, 24, 91, 0.35);
+            "
+            >Book a Visit</a
+          >
+        </div>
+        <button id="menuBtn" class="lg:hidden text-gray-700 text-xl">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+      <div
+        id="mobileMenu"
+        class="hidden lg:hidden mt-4 pb-4 border-t border-gray-100"
+      >
+        <div class="flex flex-col gap-3 pt-4">
+          <a href="index.html" class="text-sm text-gray-700 px-2">Home</a>
+          <a href="about.html" class="text-sm text-gray-700 px-2">About</a>
+          <a href="gallery.html" class="text-sm text-gray-700 px-2">Gallery</a>
+          <a
+            href="testimonials.html"
+            class="text-sm font-medium px-2"
+            style="color: #880e4f"
+            >Testimonials</a
+          >
+          <a href="contact.html" class="text-sm text-gray-700 px-2">Contact</a>
+          <a
+            href="contact.html"
+            class="mt-2 px-5 py-2.5 rounded-full text-sm font-semibold text-center text-white"
+            style="background: linear-gradient(135deg, #880e4f, #c2185b)"
+            >Book a Visit</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <header class="page-hero pt-32 pb-20 px-6 text-center">
+      <p
+        class="text-pink-200 text-sm font-medium tracking-widest uppercase mb-3"
+      >
+        Real Experiences
+      </p>
+      <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">
+        What Our Residents Say
+      </h1>
+      <p class="text-pink-100 text-lg max-w-xl mx-auto">
+        Hear from the girls who call Aashai their home away from home
+      </p>
+    </header>
+
+    <main>
+      <!-- SWIPER CAROUSEL -->
+      <section class="py-20 px-6" style="background: #fff5f8">
+        <div class="max-w-5xl mx-auto">
+          <div class="text-center mb-12" data-aos="fade-up">
+            <p class="section-tag mb-3">Featured Reviews</p>
+            <h2 class="text-3xl font-bold" style="color: #880e4f">
+              Stories From Our Residents
+            </h2>
+          </div>
+
+          <div class="swiper testimonialSwiper pb-12" data-aos="fade-up">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div
+                  class="testimonial-card rounded-2xl p-8 mx-4"
+                  style="
+                    background: white;
+                    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+                  "
+                >
+                  <div class="star-row text-lg mb-4">★★★★★</div>
+                  <p class="text-gray-600 leading-relaxed italic mb-6">
+                    "I've been staying at Aashai for over a year now, and I
+                    couldn't be happier. The security is top-notch and the
+                    management is extremely responsive. I feel completely safe
+                    here, even when I return late from college. Truly a home
+                    away from home!"
+                  </p>
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="w-11 h-11 rounded-full flex items-center justify-center font-bold text-white"
+                      style="
+                        background: linear-gradient(135deg, #880e4f, #c2185b);
+                      "
+                    >
+                      P
+                    </div>
+                    <div>
+                      <p class="font-semibold text-gray-800">Priya Sharma</p>
+                      <p class="text-xs text-gray-400">
+                        Engineering Student, COEP
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div
+                  class="testimonial-card rounded-2xl p-8 mx-4"
+                  style="
+                    background: white;
+                    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+                  "
+                >
+                  <div class="star-row text-lg mb-4">★★★★★</div>
+                  <p class="text-gray-600 leading-relaxed italic mb-6">
+                    "The location is absolutely perfect. I walk to Modern
+                    College in minutes and the Metro station is just down the
+                    road. The WiFi is fast, rooms are clean, and the caretaker
+                    is very kind. Highly recommend to any girl moving to Pune!"
+                  </p>
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="w-11 h-11 rounded-full flex items-center justify-center font-bold text-white"
+                      style="
+                        background: linear-gradient(135deg, #880e4f, #c2185b);
+                      "
+                    >
+                      A
+                    </div>
+                    <div>
+                      <p class="font-semibold text-gray-800">Ananya Kulkarni</p>
+                      <p class="text-xs text-gray-400">
+                        Arts Student, Modern College
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div
+                  class="testimonial-card rounded-2xl p-8 mx-4"
+                  style="
+                    background: white;
+                    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+                  "
+                >
+                  <div class="star-row text-lg mb-4">★★★★★</div>
+                  <p class="text-gray-600 leading-relaxed italic mb-6">
+                    "As a working woman new to Pune, I was nervous about finding
+                    safe accommodation. Aashai was a blessing! The gated
+                    apartment, CCTV, and strict visitor policy gave my parents
+                    peace of mind. Clean rooms, good water supply — everything
+                    you need."
+                  </p>
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="w-11 h-11 rounded-full flex items-center justify-center font-bold text-white"
+                      style="
+                        background: linear-gradient(135deg, #880e4f, #c2185b);
+                      "
+                    >
+                      N
+                    </div>
+                    <div>
+                      <p class="font-semibold text-gray-800">Neha Desai</p>
+                      <p class="text-xs text-gray-400">
+                        Software Engineer, IT Company
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div
+                  class="testimonial-card rounded-2xl p-8 mx-4"
+                  style="
+                    background: white;
+                    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+                  "
+                >
+                  <div class="star-row text-lg mb-4">★★★★★</div>
+                  <p class="text-gray-600 leading-relaxed italic mb-6">
+                    "The room is well-furnished with a comfortable bed, spacious
+                    cupboard, and locker. The common kitchen has all the
+                    appliances you need. Regular cleaning staff keeps everything
+                    spotless. Best affordable PG in Shivaji Nagar, hands down!"
+                  </p>
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="w-11 h-11 rounded-full flex items-center justify-center font-bold text-white"
+                      style="
+                        background: linear-gradient(135deg, #880e4f, #c2185b);
+                      "
+                    >
+                      R
+                    </div>
+                    <div>
+                      <p class="font-semibold text-gray-800">Rutuja Patil</p>
+                      <p class="text-xs text-gray-400">Medical Student, Pune</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div
+                  class="testimonial-card rounded-2xl p-8 mx-4"
+                  style="
+                    background: white;
+                    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+                  "
+                >
+                  <div class="star-row text-lg mb-4">★★★★★</div>
+                  <p class="text-gray-600 leading-relaxed italic mb-6">
+                    "I shifted from Nagpur and was looking for a place with
+                    homely vibes. Aashai is exactly that — peaceful
+                    neighbourhood, friendly residents, and a management that
+                    truly cares. My parents visited and were impressed with the
+                    cleanliness and safety arrangements."
+                  </p>
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="w-11 h-11 rounded-full flex items-center justify-center font-bold text-white"
+                      style="
+                        background: linear-gradient(135deg, #880e4f, #c2185b);
+                      "
+                    >
+                      S
+                    </div>
+                    <div>
+                      <p class="font-semibold text-gray-800">Sneha Rathod</p>
+                      <p class="text-xs text-gray-400">
+                        MBA Student, Symbiosis
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div
+                  class="testimonial-card rounded-2xl p-8 mx-4"
+                  style="
+                    background: white;
+                    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+                  "
+                >
+                  <div class="star-row text-lg mb-4">★★★★★</div>
+                  <p class="text-gray-600 leading-relaxed italic mb-6">
+                    "The price-to-value ratio at Aashai is unbeatable. You get a
+                    secure gated apartment, high-speed WiFi, washing machine,
+                    and 24×7 drinking water — all in one of Pune's best
+                    locations. I've recommended it to three of my friends
+                    already!"
+                  </p>
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="w-11 h-11 rounded-full flex items-center justify-center font-bold text-white"
+                      style="
+                        background: linear-gradient(135deg, #880e4f, #c2185b);
+                      "
+                    >
+                      K
+                    </div>
+                    <div>
+                      <p class="font-semibold text-gray-800">Komal Joshi</p>
+                      <p class="text-xs text-gray-400">
+                        BBA Student, Fergusson College
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-pagination mt-6"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STATIC GRID (for SEO) -->
+      <section class="py-16 px-6">
+        <div class="max-w-6xl mx-auto">
+          <div class="text-center mb-12" data-aos="fade-up">
+            <p class="section-tag mb-3">All Reviews</p>
+            <h2 class="text-3xl font-bold" style="color: #880e4f">
+              More From Our Residents
+            </h2>
+          </div>
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <article
+              class="testimonial-card rounded-2xl p-7"
+              style="
+                background: white;
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+              "
+              data-aos="fade-up"
+            >
+              <div class="star-row mb-3">★★★★★</div>
+              <p class="text-gray-600 text-sm leading-relaxed italic mb-5">
+                "Security is top-notch. I feel completely safe here, even when I
+                return late from college."
+              </p>
+              <div class="flex items-center gap-3">
+                <div
+                  class="w-9 h-9 rounded-full flex items-center justify-center text-white text-sm font-bold"
+                  style="background: linear-gradient(135deg, #880e4f, #c2185b)"
+                >
+                  P
+                </div>
+                <div>
+                  <p class="font-semibold text-gray-800 text-sm">
+                    Priya Sharma
+                  </p>
+                  <p class="text-xs text-gray-400">Engineering Student</p>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="testimonial-card rounded-2xl p-7"
+              style="
+                background: white;
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+              "
+              data-aos="fade-up"
+              data-aos-delay="50"
+            >
+              <div class="star-row mb-3">★★★★★</div>
+              <p class="text-gray-600 text-sm leading-relaxed italic mb-5">
+                "The location is perfect. I walk to Modern College in minutes
+                and the Metro is just down the road."
+              </p>
+              <div class="flex items-center gap-3">
+                <div
+                  class="w-9 h-9 rounded-full flex items-center justify-center text-white text-sm font-bold"
+                  style="background: linear-gradient(135deg, #880e4f, #c2185b)"
+                >
+                  A
+                </div>
+                <div>
+                  <p class="font-semibold text-gray-800 text-sm">
+                    Ananya Kulkarni
+                  </p>
+                  <p class="text-xs text-gray-400">Arts Student</p>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="testimonial-card rounded-2xl p-7"
+              style="
+                background: white;
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+              "
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <div class="star-row mb-3">★★★★★</div>
+              <p class="text-gray-600 text-sm leading-relaxed italic mb-5">
+                "Aashai was a blessing. The gated apartment and CCTV gave my
+                parents complete peace of mind."
+              </p>
+              <div class="flex items-center gap-3">
+                <div
+                  class="w-9 h-9 rounded-full flex items-center justify-center text-white text-sm font-bold"
+                  style="background: linear-gradient(135deg, #880e4f, #c2185b)"
+                >
+                  N
+                </div>
+                <div>
+                  <p class="font-semibold text-gray-800 text-sm">Neha Desai</p>
+                  <p class="text-xs text-gray-400">Software Engineer</p>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="testimonial-card rounded-2xl p-7"
+              style="
+                background: white;
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+              "
+              data-aos="fade-up"
+            >
+              <div class="star-row mb-3">★★★★★</div>
+              <p class="text-gray-600 text-sm leading-relaxed italic mb-5">
+                "Well-furnished rooms with spacious cupboard and locker. Regular
+                cleaning keeps everything spotless."
+              </p>
+              <div class="flex items-center gap-3">
+                <div
+                  class="w-9 h-9 rounded-full flex items-center justify-center text-white text-sm font-bold"
+                  style="background: linear-gradient(135deg, #880e4f, #c2185b)"
+                >
+                  R
+                </div>
+                <div>
+                  <p class="font-semibold text-gray-800 text-sm">
+                    Rutuja Patil
+                  </p>
+                  <p class="text-xs text-gray-400">Medical Student</p>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="testimonial-card rounded-2xl p-7"
+              style="
+                background: white;
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+              "
+              data-aos="fade-up"
+              data-aos-delay="50"
+            >
+              <div class="star-row mb-3">★★★★★</div>
+              <p class="text-gray-600 text-sm leading-relaxed italic mb-5">
+                "Peaceful neighbourhood, friendly residents and management that
+                truly cares. My parents were impressed!"
+              </p>
+              <div class="flex items-center gap-3">
+                <div
+                  class="w-9 h-9 rounded-full flex items-center justify-center text-white text-sm font-bold"
+                  style="background: linear-gradient(135deg, #880e4f, #c2185b)"
+                >
+                  S
+                </div>
+                <div>
+                  <p class="font-semibold text-gray-800 text-sm">
+                    Sneha Rathod
+                  </p>
+                  <p class="text-xs text-gray-400">MBA Student</p>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="testimonial-card rounded-2xl p-7"
+              style="
+                background: white;
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+              "
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <div class="star-row mb-3">★★★★★</div>
+              <p class="text-gray-600 text-sm leading-relaxed italic mb-5">
+                "Best price-to-value PG in Shivaji Nagar. WiFi, washing machine,
+                24×7 water — all at an affordable price!"
+              </p>
+              <div class="flex items-center gap-3">
+                <div
+                  class="w-9 h-9 rounded-full flex items-center justify-center text-white text-sm font-bold"
+                  style="background: linear-gradient(135deg, #880e4f, #c2185b)"
+                >
+                  K
+                </div>
+                <div>
+                  <p class="font-semibold text-gray-800 text-sm">Komal Joshi</p>
+                  <p class="text-xs text-gray-400">BBA Student</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Google Review CTA -->
+          <div class="text-center mt-14" data-aos="fade-up">
+            <p class="text-gray-500 mb-2">
+              Had a great experience? Share it with others!
+            </p>
+            <a
+              href="https://g.page/review"
+              target="_blank"
+              class="inline-flex items-center gap-3 px-8 py-4 rounded-full font-semibold text-sm transition-all hover:scale-105"
+              style="
+                background: linear-gradient(135deg, #880e4f, #c2185b);
+                color: white;
+                box-shadow: 0 8px 25px rgba(194, 24, 91, 0.35);
+              "
+            >
+              <i class="fab fa-google text-lg"></i>Leave Us a Review on Google
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer style="background: #1a0a10; color: #e0c0cc" class="pt-14 pb-6 px-6">
+      <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10 mb-10">
+        <div>
+          <div class="flex items-center gap-2 mb-4">
+            <div
+              class="w-9 h-9 rounded-lg flex items-center justify-center"
+              style="background: linear-gradient(135deg, #880e4f, #c2185b)"
+            >
+              <i class="fas fa-home text-white text-sm"></i>
+            </div>
+            <span
+              class="font-bold text-lg text-white"
+              style="font-family: 'Playfair Display', serif"
+              >Aashai Girls PG</span
+            >
+          </div>
+          <p class="text-sm leading-relaxed opacity-70">
+            Safe, comfortable, and affordable PG for girls in Shivaji Nagar,
+            Pune.
+          </p>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-4">Quick Links</h4>
+          <div class="flex flex-col gap-2 text-sm opacity-70">
+            <a href="index.html" class="hover:opacity-100">Home</a>
+            <a href="about.html" class="hover:opacity-100">About Us</a>
+            <a href="gallery.html" class="hover:opacity-100">Gallery</a>
+            <a href="testimonials.html" class="hover:opacity-100"
+              >Testimonials</a
+            >
+            <a href="contact.html" class="hover:opacity-100">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-4">Contact Info</h4>
+          <div class="flex flex-col gap-3 text-sm opacity-70">
+            <p>
+              <i class="fas fa-map-marker-alt mr-2" style="color: #c2185b"></i
+              >Rama Ganesh Apartments, Revenue Colony, Shivaji Nagar, Pune –
+              411005
+            </p>
+            <p>
+              <i class="fas fa-phone mr-2" style="color: #c2185b"></i>+91 XXXXX
+              XXXXX
+            </p>
+            <p>
+              <i class="fas fa-envelope mr-2" style="color: #c2185b"></i
+              >info@aashaipg.com
+            </p>
+          </div>
+        </div>
+      </div>
+      <div
+        class="border-t pt-6 text-center text-sm opacity-50"
+        style="border-color: rgba(255, 255, 255, 0.1)"
+      >
+        &copy; 2025 Aashai Girls PG. All Rights Reserved.
+      </div>
+    </footer>
+
+    <a
+      href="https://wa.me/91XXXXXXXXXX"
+      target="_blank"
+      class="whatsapp-float"
+      title="Chat on WhatsApp"
+    >
+      <i class="fab fa-whatsapp"></i>
+    </a>
+    <button
+      class="back-top"
+      id="backTop"
+      onclick="window.scrollTo({top:0,behavior:'smooth'})"
+    >
+      <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+      AOS.init({ duration: 800, once: true, offset: 80 });
+      document.getElementById("menuBtn").addEventListener("click", () => {
+        document.getElementById("mobileMenu").classList.toggle("hidden");
+      });
+      window.addEventListener("scroll", () => {
+        document
+          .getElementById("backTop")
+          .classList.toggle("show", window.scrollY > 400);
+      });
+
+      new Swiper(".testimonialSwiper", {
+        slidesPerView: 1,
+        spaceBetween: 20,
+        loop: true,
+        autoplay: { delay: 5000, disableOnInteraction: false },
+        pagination: { el: ".swiper-pagination", clickable: true },
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+        breakpoints: { 768: { slidesPerView: 2 }, 1024: { slidesPerView: 2 } },
+      });
+    </script>
+  </body>
+</html>

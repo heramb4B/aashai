@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery – Aashai Girls PG, Shivaji Nagar, Pune</title>
+    <meta
+      name="description"
+      content="Browse photos of Aashai Girls PG — rooms, common areas, kitchen, and building surroundings in Shivaji Nagar, Pune."
+    />
+    <meta property="og:title" content="Gallery – Aashai Girls PG" />
+    <meta
+      property="og:description"
+      content="See the rooms, amenities and surroundings of Aashai Girls PG, Pune."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      :root {
+        --primary: #c2185b;
+        --primary-dark: #880e4f;
+      }
+      * {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        background: #fafafa;
+        color: #2d2d2d;
+      }
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: "Playfair Display", serif;
+      }
+
+      .nav-link {
+        position: relative;
+      }
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        bottom: -2px;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background: var(--primary);
+        transition: 0.3s;
+      }
+      .nav-link:hover::after,
+      .nav-link.active::after {
+        width: 100%;
+      }
+
+      .page-hero {
+        background: linear-gradient(
+            135deg,
+            rgba(136, 14, 79, 0.92),
+            rgba(194, 24, 91, 0.85)
+          ),
+          url("https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=1920&q=80")
+            center/cover;
+      }
+
+      .filter-btn {
+        transition: all 0.3s;
+      }
+      .filter-btn.active {
+        background: linear-gradient(135deg, #880e4f, #c2185b);
+        color: white;
+        border-color: #880e4f;
+      }
+
+      .gallery-item {
+        cursor: pointer;
+        overflow: hidden;
+        border-radius: 1rem;
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+      .gallery-item:hover {
+        transform: scale(1.02);
+        box-shadow: 0 20px 40px rgba(194, 24, 91, 0.2);
+      }
+      .gallery-item .overlay {
+        opacity: 0;
+        transition: opacity 0.3s;
+        background: rgba(136, 14, 79, 0.7);
+      }
+      .gallery-item:hover .overlay {
+        opacity: 1;
+      }
+
+      .whatsapp-float {
+        position: fixed;
+        bottom: 24px;
+        right: 24px;
+        z-index: 999;
+        background: #25d366;
+        color: white;
+        border-radius: 50%;
+        width: 58px;
+        height: 58px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.6rem;
+        box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
+        transition: transform 0.3s;
+      }
+      .whatsapp-float:hover {
+        transform: scale(1.1);
+      }
+      .back-top {
+        position: fixed;
+        bottom: 90px;
+        right: 24px;
+        z-index: 999;
+        background: var(--primary);
+        color: white;
+        border-radius: 50%;
+        width: 42px;
+        height: 42px;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        font-size: 1rem;
+        box-shadow: 0 4px 15px rgba(194, 24, 91, 0.4);
+        cursor: pointer;
+      }
+      .back-top.show {
+        display: flex;
+      }
+      .section-tag {
+        font-size: 0.75rem;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: var(--primary);
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav
+      id="navbar"
+      class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4 px-6 lg:px-12"
+      style="
+        background: rgba(255, 255, 255, 0.97);
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+      "
+    >
+      <div class="max-w-7xl mx-auto flex items-center justify-between">
+        <a href="index.html" class="flex items-center gap-2">
+          <div
+            class="w-10 h-10 rounded-xl flex items-center justify-center"
+            style="background: linear-gradient(135deg, #880e4f, #c2185b)"
+          >
+            <i class="fas fa-home text-white text-sm"></i>
+          </div>
+          <div>
+            <span
+              class="font-bold text-xl"
+              style="font-family: 'Playfair Display', serif; color: #880e4f"
+              >Aashai</span
+            >
+            <span
+              class="text-xs block leading-none"
+              style="color: #c2185b; font-weight: 500"
+              >Girls PG</span
+            >
+          </div>
+        </a>
+        <div class="hidden lg:flex items-center gap-8">
+          <a
+            href="index.html"
+            class="nav-link text-sm font-medium text-gray-600 hover:text-pink-700"
+            >Home</a
+          >
+          <a
+            href="about.html"
+            class="nav-link text-sm font-medium text-gray-600 hover:text-pink-700"
+            >About</a
+          >
+          <a
+            href="gallery.html"
+            class="nav-link active text-sm font-medium"
+            style="color: #880e4f"
+            >Gallery</a
+          >
+          <a
+            href="testimonials.html"
+            class="nav-link text-sm font-medium text-gray-600 hover:text-pink-700"
+            >Testimonials</a
+          >
+          <a
+            href="contact.html"
+            class="nav-link text-sm font-medium text-gray-600 hover:text-pink-700"
+            >Contact</a
+          >
+          <a
+            href="contact.html"
+            class="px-5 py-2.5 rounded-full text-sm font-semibold text-white"
+            style="
+              background: linear-gradient(135deg, #880e4f, #c2185b);
+              box-shadow: 0 4px 15px rgba(194, 24, 91, 0.35);
+            "
+            >Book a Visit</a
+          >
+        </div>
+        <button id="menuBtn" class="lg:hidden text-gray-700 text-xl">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+      <div
+        id="mobileMenu"
+        class="hidden lg:hidden mt-4 pb-4 border-t border-gray-100"
+      >
+        <div class="flex flex-col gap-3 pt-4">
+          <a href="index.html" class="text-sm text-gray-700 px-2">Home</a>
+          <a href="about.html" class="text-sm text-gray-700 px-2">About</a>
+          <a
+            href="gallery.html"
+            class="text-sm font-medium px-2"
+            style="color: #880e4f"
+            >Gallery</a
+          >
+          <a href="testimonials.html" class="text-sm text-gray-700 px-2"
+            >Testimonials</a
+          >
+          <a href="contact.html" class="text-sm text-gray-700 px-2">Contact</a>
+          <a
+            href="contact.html"
+            class="mt-2 px-5 py-2.5 rounded-full text-sm font-semibold text-center text-white"
+            style="background: linear-gradient(135deg, #880e4f, #c2185b)"
+            >Book a Visit</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <header class="page-hero pt-32 pb-20 px-6 text-center">
+      <p
+        class="text-pink-200 text-sm font-medium tracking-widest uppercase mb-3"
+      >
+        Visual Tour
+      </p>
+      <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">Gallery</h1>
+      <p class="text-pink-100 text-lg max-w-xl mx-auto">
+        Take a look at your future home — rooms, common spaces, kitchen & more
+      </p>
+    </header>
+
+    <main class="py-16 px-6">
+      <div class="max-w-6xl mx-auto">
+        <!-- FILTERS -->
+        <div
+          class="flex flex-wrap justify-center gap-3 mb-12"
+          data-aos="fade-up"
+        >
+          <button
+            class="filter-btn active px-5 py-2 rounded-full text-sm font-medium border"
+            style="border-color: #c2185b"
+            data-filter="all"
+          >
+            All Photos
+          </button>
+          <button
+            class="filter-btn px-5 py-2 rounded-full text-sm font-medium border border-gray-300 text-gray-600"
+            data-filter="rooms"
+          >
+            Rooms
+          </button>
+          <button
+            class="filter-btn px-5 py-2 rounded-full text-sm font-medium border border-gray-300 text-gray-600"
+            data-filter="common"
+          >
+            Common Areas
+          </button>
+          <button
+            class="filter-btn px-5 py-2 rounded-full text-sm font-medium border border-gray-300 text-gray-600"
+            data-filter="kitchen"
+          >
+            Kitchen
+          </button>
+          <button
+            class="filter-btn px-5 py-2 rounded-full text-sm font-medium border border-gray-300 text-gray-600"
+            data-filter="building"
+          >
+            Building & Surroundings
+          </button>
+        </div>
+
+        <!-- GALLERY GRID -->
+        <div
+          id="galleryGrid"
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"
+        >
+          <!-- Rooms -->
+          <a
+            href="#"
+            class="gallery-item glightbox relative"
+            data-category="rooms"
+            data-gallery="pg"
+            data-title="Single Room"
+            data-aos="fade-up"
+          >
+            <div
+              style="
+                background: linear-gradient(135deg, #f8d7e8, #f5e6ca);
+                height: 240px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              <i class="fas fa-bed text-4xl mb-3" style="color: #c2185b"></i>
+              <p style="color: #880e4f; font-weight: 600; font-size: 0.9rem">
+                Single Room
+              </p>
+              <p class="text-xs text-gray-500 mt-1">[ Photo Placeholder ]</p>
+            </div>
+            <div
+              class="overlay absolute inset-0 flex items-center justify-center rounded-2xl"
+            >
+              <i class="fas fa-expand text-white text-2xl"></i>
+            </div>
+            <span
+              class="absolute top-3 left-3 px-3 py-1 rounded-full text-xs font-semibold text-white"
+              style="background: #880e4f"
+              >Rooms</span
+            >
+          </a>
+
+          <a
+            href="#"
+            class="gallery-item glightbox relative"
+            data-category="rooms"
+            data-gallery="pg"
+            data-title="Double Sharing Room"
+            data-aos="fade-up"
+            data-aos-delay="50"
+          >
+            <div
+              style="
+                background: linear-gradient(135deg, #ffe4ef, #fff0f5);
+                height: 240px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              <i class="fas fa-bed text-4xl mb-3" style="color: #c2185b"></i>
+              <p style="color: #880e4f; font-weight: 600; font-size: 0.9rem">
+                Double Sharing Room
+              </p>
+              <p class="text-xs text-gray-500 mt-1">[ Photo Placeholder ]</p>
+            </div>
+            <div
+              class="overlay absolute inset-0 flex items-center justify-center rounded-2xl"
+            >
+              <i class="fas fa-expand text-white text-2xl"></i>
+            </div>
+            <span
+              class="absolute top-3 left-3 px-3 py-1 rounded-full text-xs font-semibold text-white"
+              style="background: #880e4f"
+              >Rooms</span
+            >
+          </a>
+
+          <a
+            href="#"
+            class="gallery-item glightbox relative"
+            data-category="rooms"
+            data-gallery="pg"
+            data-title="Triple Sharing Room"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div
+              style="
+                background: linear-gradient(135deg, #f8d7e8, #fce4ec);
+                height: 240px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              <i
+                class="fas fa-door-closed text-4xl mb-3"
+                style="color: #c2185b"
+              ></i>
+              <p style="color: #880e4f; font-weight: 600; font-size: 0.9rem">
+                Triple Sharing Room
+              </p>
+              <p class="text-xs text-gray-500 mt-1">[ Photo Placeholder ]</p>
+            </div>
+            <div
+              class="overlay absolute inset-0 flex items-center justify-center rounded-2xl"
+            >
+              <i class="fas fa-expand text-white text-2xl"></i>
+            </div>
+            <span
+              class="absolute top-3 left-3 px-3 py-1 rounded-full text-xs font-semibold text-white"
+              style="background: #880e4f"
+              >Rooms</span
+            >
+          </a>
+
+          <a
+            href="#"
+            class="gallery-item glightbox relative"
+            data-category="rooms"
+            data-gallery="pg"
+            data-title="Room with Cupboard"
+            data-aos="fade-up"
+          >
+            <div
+              style="
+                background: linear-gradient(135deg, #fff0f5, #f5e6ca);
+                height: 240px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              <i class="fas fa-lock text-4xl mb-3" style="color: #c2185b"></i>
+              <p style="color: #880e4f; font-weight: 600; font-size: 0.9rem">
+                Cupboard & Locker
+              </p>
+              <p class="text-xs text-gray-500 mt-1">[ Photo Placeholder ]</p>
+            </div>
+            <div
+              class="overlay absolute inset-0 flex items-center justify-center rounded-2xl"
+            >
+              <i class="fas fa-expand text-white text-2xl"></i>
+            </div>
+            <span
+              class="absolute top-3 left-3 px-3 py-1 rounded-full text-xs font-semibold text-white"
+              style="background: #880e4f"
+              >Rooms</span
+            >
+          </a>
+
+          <!-- Common Areas -->
+          <a
+            href="#"
+            class="gallery-item glightbox relative"
+            data-category="common"
+            data-gallery="pg"
+            data-title="Common Living Area"
+            data-aos="fade-up"
+          >
+            <div
+              style="
+                background: linear-gradient(135deg, #e8f5e9, #f1f8e9);
+                height: 240px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              <i class="fas fa-couch text-4xl mb-3 text-green-600"></i>
+              <p class="font-semibold text-sm" style="color: #388e3c">
+                Common Living Area
+              </p>
+              <p class="text-xs text-gray-500 mt-1">[ Photo Placeholder ]</p>
+            </div>
+            <div
+              class="overlay absolute inset-0 flex items-center justify-center rounded-2xl"
+            >
+              <i class="fas fa-expand text-white text-2xl"></i>
+            </div>
+            <span
+              class="absolute top-3 left-3 px-3 py-1 rounded-full text-xs font-semibold text-white bg-green-600"
+              >Common</span
+            >
+          </a>
+
+          <a
+            href="#"
+            class="gallery-item glightbox relative"
+            data-category="common"
+            data-gallery="pg"
+            data-title="Bathroom & Washroom"
+            data-aos="fade-up"
+            data-aos-delay="50"
+          >
+            <div
+              style="
+                background: linear-gradient(135deg, #e3f2fd, #e8eaf6);
+                height: 240px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              <i class="fas fa-bath text-4xl mb-3 text-blue-600"></i>
+              <p class="font-semibold text-sm text-blue-700">Clean Bathroom</p>
+              <p class="text-xs text-gray-500 mt-1">[ Photo Placeholder ]</p>
+            </div>
+            <div
+              class="overlay absolute inset-0 flex items-center justify-center rounded-2xl"
+            >
+              <i class="fas fa-expand text-white text-2xl"></i>
+            </div>
+            <span
+              class="absolute top-3 left-3 px-3 py-1 rounded-full text-xs font-semibold text-white bg-blue-600"
+              >Common</span
+            >
+          </a>
+
+          <a
+            href="#"
+            class="gallery-item glightbox relative"
+            data-category="common"
+            data-gallery="pg"
+            data-title="Study/Work Corner"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div
+              style="
+                background: linear-gradient(135deg, #f3e5f5, #ede7f6);
+                height: 240px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              <i class="fas fa-laptop text-4xl mb-3 text-purple-600"></i>
+              <p class="font-semibold text-sm text-purple-700">Study Corner</p>
+              <p class="text-xs text-gray-500 mt-1">[ Photo Placeholder ]</p>
+            </div>
+            <div
+              class="overlay absolute inset-0 flex items-center justify-center rounded-2xl"
+            >
+              <i class="fas fa-expand text-white text-2xl"></i>
+            </div>
+            <span
+              class="absolute top-3 left-3 px-3 py-1 rounded-full text-xs font-semibold text-white bg-purple-600"
+              >Common</span
+            >
+          </a>
+
+          <!-- Kitchen -->
+          <a
+            href="#"
+            class="gallery-item glightbox relative"
+            data-category="kitchen"
+            data-gallery="pg"
+            data-title="Fully Equipped Kitchen"
+            data-aos="fade-up"
+          >
+            <div
+              style="
+                background: linear-gradient(135deg, #fff8e1, #fffde7);
+                height: 240px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              <i class="fas fa-utensils text-4xl mb-3 text-yellow-600"></i>
+              <p class="font-semibold text-sm text-yellow-700">
+                Fully Equipped Kitchen
+              </p>
+              <p class="text-xs text-gray-500 mt-1">[ Photo Placeholder ]</p>
+            </div>
+            <div
+              class="overlay absolute inset-0 flex items-center justify-center rounded-2xl"
+            >
+              <i class="fas fa-expand text-white text-2xl"></i>
+            </div>
+            <span
+              class="absolute top-3 left-3 px-3 py-1 rounded-full text-xs font-semibold text-white bg-yellow-600"
+              >Kitchen</span
+            >
+          </a>
+
+          <a
+            href="#"
+            class="gallery-item glightbox relative"
+            data-category="kitchen"
+            data-gallery="pg"
+            data-title="Refrigerator & Storage"
+            data-aos="fade-up"
+            data-aos-delay="50"
+          >
+            <div
+              style="
+                background: linear-gradient(135deg, #e0f2f1, #e8f5e9);
+                height: 240px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              <i
+                class="fas fa-thermometer-empty text-4xl mb-3 text-teal-600"
+              ></i>
+              <p class="font-semibold text-sm text-teal-700">
+                Refrigerator & Storage
+              </p>
+              <p class="text-xs text-gray-500 mt-1">[ Photo Placeholder ]</p>
+            </div>
+            <div
+              class="overlay absolute inset-0 flex items-center justify-center rounded-2xl"
+            >
+              <i class="fas fa-expand text-white text-2xl"></i>
+            </div>
+            <span
+              class="absolute top-3 left-3 px-3 py-1 rounded-full text-xs font-semibold text-white bg-teal-600"
+              >Kitchen</span
+            >
+          </a>
+
+          <!-- Building -->
+          <a
+            href="#"
+            class="gallery-item glightbox relative"
+            data-category="building"
+            data-gallery="pg"
+            data-title="Building Entrance"
+            data-aos="fade-up"
+          >
+            <div
+              style="
+                background: linear-gradient(135deg, #fbe9e7, #fff3e0);
+                height: 240px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              <i class="fas fa-building text-4xl mb-3 text-orange-600"></i>
+              <p class="font-semibold text-sm text-orange-700">
+                Building Entrance
+              </p>
+              <p class="text-xs text-gray-500 mt-1">[ Photo Placeholder ]</p>
+            </div>
+            <div
+              class="overlay absolute inset-0 flex items-center justify-center rounded-2xl"
+            >
+              <i class="fas fa-expand text-white text-2xl"></i>
+            </div>
+            <span
+              class="absolute top-3 left-3 px-3 py-1 rounded-full text-xs font-semibold text-white bg-orange-600"
+              >Building</span
+            >
+          </a>
+
+          <a
+            href="#"
+            class="gallery-item glightbox relative"
+            data-category="building"
+            data-gallery="pg"
+            data-title="Building Surroundings"
+            data-aos="fade-up"
+            data-aos-delay="50"
+          >
+            <div
+              style="
+                background: linear-gradient(135deg, #e8f5e9, #f1f8e9);
+                height: 240px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              <i class="fas fa-tree text-4xl mb-3 text-green-700"></i>
+              <p class="font-semibold text-sm text-green-800">
+                Peaceful Surroundings
+              </p>
+              <p class="text-xs text-gray-500 mt-1">[ Photo Placeholder ]</p>
+            </div>
+            <div
+              class="overlay absolute inset-0 flex items-center justify-center rounded-2xl"
+            >
+              <i class="fas fa-expand text-white text-2xl"></i>
+            </div>
+            <span
+              class="absolute top-3 left-3 px-3 py-1 rounded-full text-xs font-semibold text-white bg-green-700"
+              >Building</span
+            >
+          </a>
+
+          <a
+            href="#"
+            class="gallery-item glightbox relative"
+            data-category="building"
+            data-gallery="pg"
+            data-title="Gated Entry & Security"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div
+              style="
+                background: linear-gradient(135deg, #ede7f6, #f3e5f5);
+                height: 240px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              <i class="fas fa-shield-alt text-4xl mb-3 text-purple-700"></i>
+              <p class="font-semibold text-sm text-purple-800">
+                Gated Entry & Security
+              </p>
+              <p class="text-xs text-gray-500 mt-1">[ Photo Placeholder ]</p>
+            </div>
+            <div
+              class="overlay absolute inset-0 flex items-center justify-center rounded-2xl"
+            >
+              <i class="fas fa-expand text-white text-2xl"></i>
+            </div>
+            <span
+              class="absolute top-3 left-3 px-3 py-1 rounded-full text-xs font-semibold text-white bg-purple-700"
+              >Building</span
+            >
+          </a>
+        </div>
+
+        <!-- No results message -->
+        <div id="noResults" class="hidden text-center py-16">
+          <i class="fas fa-images text-4xl text-gray-300 mb-4"></i>
+          <p class="text-gray-400">No photos in this category yet.</p>
+        </div>
+
+        <!-- CTA -->
+        <div class="text-center mt-16" data-aos="fade-up">
+          <p class="text-gray-500 mb-4">Want to see it in person?</p>
+          <a
+            href="contact.html"
+            class="inline-block px-8 py-3 rounded-full font-semibold text-sm text-white transition-all hover:scale-105"
+            style="
+              background: linear-gradient(135deg, #880e4f, #c2185b);
+              box-shadow: 0 8px 25px rgba(194, 24, 91, 0.35);
+            "
+          >
+            <i class="fas fa-calendar-check mr-2"></i>Book a Visit
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer
+      style="background: #1a0a10; color: #e0c0cc"
+      class="pt-14 pb-6 px-6 mt-10"
+    >
+      <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10 mb-10">
+        <div>
+          <div class="flex items-center gap-2 mb-4">
+            <div
+              class="w-9 h-9 rounded-lg flex items-center justify-center"
+              style="background: linear-gradient(135deg, #880e4f, #c2185b)"
+            >
+              <i class="fas fa-home text-white text-sm"></i>
+            </div>
+            <span
+              class="font-bold text-lg text-white"
+              style="font-family: 'Playfair Display', serif"
+              >Aashai Girls PG</span
+            >
+          </div>
+          <p class="text-sm leading-relaxed opacity-70">
+            Safe, comfortable, and affordable PG for girls in Shivaji Nagar,
+            Pune.
+          </p>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-4">Quick Links</h4>
+          <div class="flex flex-col gap-2 text-sm opacity-70">
+            <a href="index.html" class="hover:opacity-100">Home</a>
+            <a href="about.html" class="hover:opacity-100">About Us</a>
+            <a href="gallery.html" class="hover:opacity-100">Gallery</a>
+            <a href="testimonials.html" class="hover:opacity-100"
+              >Testimonials</a
+            >
+            <a href="contact.html" class="hover:opacity-100">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-4">Contact Info</h4>
+          <div class="flex flex-col gap-3 text-sm opacity-70">
+            <p>
+              <i class="fas fa-map-marker-alt mr-2" style="color: #c2185b"></i
+              >Rama Ganesh Apartments, Revenue Colony, Shivaji Nagar, Pune –
+              411005
+            </p>
+            <p>
+              <i class="fas fa-phone mr-2" style="color: #c2185b"></i>+91 XXXXX
+              XXXXX
+            </p>
+            <p>
+              <i class="fas fa-envelope mr-2" style="color: #c2185b"></i
+              >info@aashaipg.com
+            </p>
+          </div>
+        </div>
+      </div>
+      <div
+        class="border-t pt-6 text-center text-sm opacity-50"
+        style="border-color: rgba(255, 255, 255, 0.1)"
+      >
+        &copy; 2025 Aashai Girls PG. All Rights Reserved.
+      </div>
+    </footer>
+
+    <a
+      href="https://wa.me/91XXXXXXXXXX"
+      target="_blank"
+      class="whatsapp-float"
+      title="Chat on WhatsApp"
+    >
+      <i class="fab fa-whatsapp"></i>
+    </a>
+    <button
+      class="back-top"
+      id="backTop"
+      title="Back to top"
+      onclick="window.scrollTo({top:0,behavior:'smooth'})"
+    >
+      <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+    <script>
+      AOS.init({ duration: 800, once: true, offset: 80 });
+      document.getElementById("menuBtn").addEventListener("click", () => {
+        document.getElementById("mobileMenu").classList.toggle("hidden");
+      });
+      window.addEventListener("scroll", () => {
+        document
+          .getElementById("backTop")
+          .classList.toggle("show", window.scrollY > 400);
+      });
+
+      // Gallery filter
+      const filterBtns = document.querySelectorAll(".filter-btn");
+      const galleryItems = document.querySelectorAll(".gallery-item");
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          filterBtns.forEach((b) => {
+            b.classList.remove("active");
+            b.style.background = "";
+            b.style.color = "#374151";
+            b.style.borderColor = "#D1D5DB";
+          });
+          btn.classList.add("active");
+
+          const filter = btn.dataset.filter;
+          let visible = 0;
+          galleryItems.forEach((item) => {
+            const show = filter === "all" || item.dataset.category === filter;
+            item.style.display = show ? "" : "none";
+            if (show) visible++;
+          });
+          document
+            .getElementById("noResults")
+            .classList.toggle("hidden", visible > 0);
+        });
+      });
+
+      // GLightbox
+      const lightbox = GLightbox({
+        selector: ".glightbox",
+        touchNavigation: true,
+        loop: true,
+      });
+    </script>
+  </body>
+</html>

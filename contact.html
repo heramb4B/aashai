@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us – Aashai Girls PG, Shivaji Nagar, Pune</title>
+    <meta
+      name="description"
+      content="Get in touch with Aashai Girls PG — book a visit, enquire about rooms, or find us at Rama Ganesh Apartments, Shivaji Nagar, Pune."
+    />
+    <meta property="og:title" content="Contact – Aashai Girls PG" />
+    <meta
+      property="og:description"
+      content="Book a visit or enquire about rooms at Aashai Girls PG, Shivaji Nagar, Pune."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      :root {
+        --primary: #c2185b;
+        --primary-dark: #880e4f;
+      }
+      * {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        background: #fafafa;
+        color: #2d2d2d;
+      }
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: "Playfair Display", serif;
+      }
+
+      .nav-link {
+        position: relative;
+      }
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        bottom: -2px;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background: var(--primary);
+        transition: 0.3s;
+      }
+      .nav-link:hover::after,
+      .nav-link.active::after {
+        width: 100%;
+      }
+
+      .page-hero {
+        background: linear-gradient(
+            135deg,
+            rgba(136, 14, 79, 0.92),
+            rgba(194, 24, 91, 0.85)
+          ),
+          url("https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=1920&q=80")
+            center/cover;
+      }
+
+      .form-input {
+        width: 100%;
+        padding: 12px 16px;
+        border: 1.5px solid #e5e7eb;
+        border-radius: 12px;
+        font-size: 0.875rem;
+        font-family: "Inter", sans-serif;
+        transition: border-color 0.3s, box-shadow 0.3s;
+        background: white;
+        outline: none;
+      }
+      .form-input:focus {
+        border-color: #c2185b;
+        box-shadow: 0 0 0 3px rgba(194, 24, 91, 0.1);
+      }
+      .form-label {
+        font-size: 0.8rem;
+        font-weight: 600;
+        color: #555;
+        margin-bottom: 6px;
+        display: block;
+      }
+
+      .contact-info-item {
+        border-left: 3px solid var(--primary);
+      }
+
+      .whatsapp-float {
+        position: fixed;
+        bottom: 24px;
+        right: 24px;
+        z-index: 999;
+        background: #25d366;
+        color: white;
+        border-radius: 50%;
+        width: 58px;
+        height: 58px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.6rem;
+        box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
+        transition: transform 0.3s;
+      }
+      .whatsapp-float:hover {
+        transform: scale(1.1);
+      }
+      .back-top {
+        position: fixed;
+        bottom: 90px;
+        right: 24px;
+        z-index: 999;
+        background: var(--primary);
+        color: white;
+        border-radius: 50%;
+        width: 42px;
+        height: 42px;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+      }
+      .back-top.show {
+        display: flex;
+      }
+      .section-tag {
+        font-size: 0.75rem;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: var(--primary);
+        font-weight: 600;
+      }
+
+      .submit-btn {
+        width: 100%;
+        padding: 14px;
+        border-radius: 50px;
+        background: linear-gradient(135deg, #880e4f, #c2185b);
+        color: white;
+        font-weight: 600;
+        font-size: 0.9rem;
+        cursor: pointer;
+        transition: transform 0.2s, box-shadow 0.2s;
+        border: none;
+        font-family: "Inter", sans-serif;
+      }
+      .submit-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(194, 24, 91, 0.4);
+      }
+
+      .success-msg {
+        display: none;
+        background: #e8f5e9;
+        border: 1px solid #a5d6a7;
+        border-radius: 12px;
+        padding: 16px;
+        color: #2e7d32;
+        text-align: center;
+        font-size: 0.875rem;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav
+      class="fixed top-0 left-0 right-0 z-50 py-4 px-6 lg:px-12"
+      style="
+        background: rgba(255, 255, 255, 0.97);
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+      "
+    >
+      <div class="max-w-7xl mx-auto flex items-center justify-between">
+        <a href="index.html" class="flex items-center gap-2">
+          <div
+            class="w-10 h-10 rounded-xl flex items-center justify-center"
+            style="background: linear-gradient(135deg, #880e4f, #c2185b)"
+          >
+            <i class="fas fa-home text-white text-sm"></i>
+          </div>
+          <div>
+            <span
+              class="font-bold text-xl"
+              style="font-family: 'Playfair Display', serif; color: #880e4f"
+              >Aashai</span
+            >
+            <span
+              class="text-xs block leading-none"
+              style="color: #c2185b; font-weight: 500"
+              >Girls PG</span
+            >
+          </div>
+        </a>
+        <div class="hidden lg:flex items-center gap-8">
+          <a
+            href="index.html"
+            class="nav-link text-sm font-medium text-gray-600"
+            >Home</a
+          >
+          <a
+            href="about.html"
+            class="nav-link text-sm font-medium text-gray-600"
+            >About</a
+          >
+          <a
+            href="gallery.html"
+            class="nav-link text-sm font-medium text-gray-600"
+            >Gallery</a
+          >
+          <a
+            href="testimonials.html"
+            class="nav-link text-sm font-medium text-gray-600"
+            >Testimonials</a
+          >
+          <a
+            href="contact.html"
+            class="nav-link active text-sm font-medium"
+            style="color: #880e4f"
+            >Contact</a
+          >
+          <a
+            href="contact.html"
+            class="px-5 py-2.5 rounded-full text-sm font-semibold text-white"
+            style="
+              background: linear-gradient(135deg, #880e4f, #c2185b);
+              box-shadow: 0 4px 15px rgba(194, 24, 91, 0.35);
+            "
+            >Book a Visit</a
+          >
+        </div>
+        <button id="menuBtn" class="lg:hidden text-gray-700 text-xl">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+      <div
+        id="mobileMenu"
+        class="hidden lg:hidden mt-4 pb-4 border-t border-gray-100"
+      >
+        <div class="flex flex-col gap-3 pt-4">
+          <a href="index.html" class="text-sm text-gray-700 px-2">Home</a>
+          <a href="about.html" class="text-sm text-gray-700 px-2">About</a>
+          <a href="gallery.html" class="text-sm text-gray-700 px-2">Gallery</a>
+          <a href="testimonials.html" class="text-sm text-gray-700 px-2"
+            >Testimonials</a
+          >
+          <a
+            href="contact.html"
+            class="text-sm font-medium px-2"
+            style="color: #880e4f"
+            >Contact</a
+          >
+          <a
+            href="contact.html"
+            class="mt-2 px-5 py-2.5 rounded-full text-sm font-semibold text-center text-white"
+            style="background: linear-gradient(135deg, #880e4f, #c2185b)"
+            >Book a Visit</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <header class="page-hero pt-32 pb-20 px-6 text-center">
+      <p
+        class="text-pink-200 text-sm font-medium tracking-widest uppercase mb-3"
+      >
+        Reach Out
+      </p>
+      <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">
+        Get In Touch
+      </h1>
+      <p class="text-pink-100 text-lg max-w-xl mx-auto">
+        We're here to answer all your questions and help you find your perfect
+        room
+      </p>
+    </header>
+
+    <main class="py-16 px-6">
+      <div class="max-w-6xl mx-auto">
+        <!-- CONTACT GRID -->
+        <div class="grid lg:grid-cols-2 gap-12">
+          <!-- FORM -->
+          <div data-aos="fade-right">
+            <div
+              class="rounded-3xl p-8"
+              style="
+                background: white;
+                box-shadow: 0 8px 40px rgba(0, 0, 0, 0.08);
+              "
+            >
+              <p class="section-tag mb-2">Send Enquiry</p>
+              <h2 class="text-2xl font-bold mb-6" style="color: #880e4f">
+                Book a Visit or Ask Us Anything
+              </h2>
+
+              <div id="successMsg" class="success-msg">
+                <i class="fas fa-check-circle text-xl mb-2 block"></i>
+                Thank you! Your enquiry has been submitted. We'll contact you
+                within 24 hours.
+              </div>
+
+              <form id="enquiryForm" class="space-y-5">
+                <div>
+                  <label class="form-label" for="fullName">Full Name *</label>
+                  <input
+                    class="form-input"
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    placeholder="Enter your full name"
+                    required
+                  />
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                  <div>
+                    <label class="form-label" for="phone">Phone Number *</label>
+                    <input
+                      class="form-input"
+                      type="tel"
+                      id="phone"
+                      name="phone"
+                      placeholder="+91 XXXXX XXXXX"
+                      required
+                    />
+                  </div>
+                  <div>
+                    <label class="form-label" for="moveInDate"
+                      >Move-in Date</label
+                    >
+                    <input
+                      class="form-input"
+                      type="date"
+                      id="moveInDate"
+                      name="moveInDate"
+                    />
+                  </div>
+                </div>
+                <div>
+                  <label class="form-label" for="email">Email Address *</label>
+                  <input
+                    class="form-input"
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="your@email.com"
+                    required
+                  />
+                </div>
+                <div>
+                  <label class="form-label" for="roomType">Room Type</label>
+                  <select class="form-input" id="roomType" name="roomType">
+                    <option value="">Select room type</option>
+                    <option value="single">Single Occupancy</option>
+                    <option value="double">Double Sharing</option>
+                    <option value="triple">Triple Sharing</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="form-label" for="message">Message</label>
+                  <textarea
+                    class="form-input"
+                    id="message"
+                    name="message"
+                    rows="4"
+                    placeholder="Tell us about your requirements, any questions you have..."
+                  ></textarea>
+                </div>
+                <button type="submit" class="submit-btn">
+                  <i class="fas fa-paper-plane mr-2"></i>Send Enquiry
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <!-- CONTACT DETAILS -->
+          <div data-aos="fade-left">
+            <p class="section-tag mb-2">Contact Details</p>
+            <h2 class="text-2xl font-bold mb-8" style="color: #880e4f">
+              Find Us & Reach Out
+            </h2>
+
+            <div class="space-y-5 mb-8">
+              <div
+                class="contact-info-item rounded-r-2xl p-5 pl-6"
+                style="
+                  background: white;
+                  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+                "
+              >
+                <div class="flex items-start gap-4">
+                  <div
+                    class="w-10 h-10 rounded-lg flex items-center justify-center flex-shrink-0"
+                    style="background: #fff0f5"
+                  >
+                    <i class="fas fa-map-marker-alt" style="color: #c2185b"></i>
+                  </div>
+                  <div>
+                    <p class="font-semibold text-gray-800 text-sm mb-1">
+                      Address
+                    </p>
+                    <p class="text-gray-600 text-sm">
+                      Rama Ganesh Apartments, Revenue Colony,<br />Shivaji
+                      Nagar, Pune – 411005
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="contact-info-item rounded-r-2xl p-5 pl-6"
+                style="
+                  background: white;
+                  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+                "
+              >
+                <div class="flex items-start gap-4">
+                  <div
+                    class="w-10 h-10 rounded-lg flex items-center justify-center flex-shrink-0"
+                    style="background: #fff0f5"
+                  >
+                    <i class="fas fa-phone" style="color: #c2185b"></i>
+                  </div>
+                  <div>
+                    <p class="font-semibold text-gray-800 text-sm mb-1">
+                      Phone
+                    </p>
+                    <a
+                      href="tel:+91XXXXXXXXXX"
+                      class="text-gray-600 text-sm hover:text-pink-700"
+                      >+91 XXXXX XXXXX</a
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="contact-info-item rounded-r-2xl p-5 pl-6"
+                style="
+                  background: white;
+                  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+                "
+              >
+                <div class="flex items-start gap-4">
+                  <div
+                    class="w-10 h-10 rounded-lg flex items-center justify-center flex-shrink-0"
+                    style="background: #fff0f5"
+                  >
+                    <i class="fas fa-envelope" style="color: #c2185b"></i>
+                  </div>
+                  <div>
+                    <p class="font-semibold text-gray-800 text-sm mb-1">
+                      Email
+                    </p>
+                    <a
+                      href="mailto:info@aashaipg.com"
+                      class="text-gray-600 text-sm hover:text-pink-700"
+                      >info@aashaipg.com</a
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="contact-info-item rounded-r-2xl p-5 pl-6"
+                style="
+                  background: white;
+                  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+                "
+              >
+                <div class="flex items-start gap-4">
+                  <div
+                    class="w-10 h-10 rounded-lg flex items-center justify-center flex-shrink-0"
+                    style="background: #fff0f5"
+                  >
+                    <i class="fas fa-clock" style="color: #c2185b"></i>
+                  </div>
+                  <div>
+                    <p class="font-semibold text-gray-800 text-sm mb-1">
+                      Working Hours
+                    </p>
+                    <p class="text-gray-600 text-sm">
+                      Mon – Sat: 9:00 AM – 7:00 PM
+                    </p>
+                    <p class="text-gray-600 text-sm">
+                      Sunday: 10:00 AM – 5:00 PM
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- WhatsApp Button -->
+            <a
+              href="https://wa.me/91XXXXXXXXXX?text=Hi!%20I%20am%20interested%20in%20a%20room%20at%20Aashai%20Girls%20PG.%20Please%20share%20details."
+              target="_blank"
+              class="flex items-center justify-center gap-3 py-4 px-6 rounded-2xl font-semibold text-white transition-all hover:scale-105 mb-6"
+              style="
+                background: #25d366;
+                box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+              "
+            >
+              <i class="fab fa-whatsapp text-2xl"></i>
+              <span>Chat with Us on WhatsApp</span>
+            </a>
+
+            <!-- Quick info -->
+            <div
+              class="rounded-2xl p-5 text-sm"
+              style="
+                background: linear-gradient(135deg, #fff0f5, #f5e6ca);
+                border: 1px solid #f8d7e8;
+              "
+            >
+              <p class="font-semibold mb-2" style="color: #880e4f">
+                <i class="fas fa-info-circle mr-2"></i>Quick Info
+              </p>
+              <div class="text-gray-600 space-y-1">
+                <p>
+                  <i class="fas fa-check mr-2" style="color: #c2185b"></i>Rooms
+                  available for immediate move-in
+                </p>
+                <p>
+                  <i class="fas fa-check mr-2" style="color: #c2185b"></i>No
+                  brokerage fees
+                </p>
+                <p>
+                  <i class="fas fa-check mr-2" style="color: #c2185b"></i
+                  >Flexible lock-in periods
+                </p>
+                <p>
+                  <i class="fas fa-check mr-2" style="color: #c2185b"></i
+                  >In-person visits welcome
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MAP -->
+        <div class="mt-16" data-aos="fade-up">
+          <h2
+            class="text-2xl font-bold mb-6 text-center"
+            style="color: #880e4f"
+          >
+            Find Us on the Map
+          </h2>
+          <div
+            class="rounded-3xl overflow-hidden"
+            style="box-shadow: 0 8px 40px rgba(0, 0, 0, 0.1); height: 380px"
+          >
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3782.744878891!2d73.8469!3d18.5314!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c06b25083097%3A0x2b0a1bb8bf46a8ba!2sRevenue%20Colony%2C%20Shivaji%20Nagar%2C%20Pune%2C%20Maharashtra%20411005!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+              width="100%"
+              height="380"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              title="Aashai Girls PG – Shivaji Nagar, Pune"
+            ></iframe>
+          </div>
+          <p class="text-center text-sm text-gray-500 mt-3">
+            <i class="fas fa-map-marker-alt mr-1" style="color: #c2185b"></i
+            >Rama Ganesh Apartments, Revenue Colony, Shivaji Nagar, Pune –
+            411005
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer
+      style="background: #1a0a10; color: #e0c0cc"
+      class="pt-14 pb-6 px-6 mt-10"
+    >
+      <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10 mb-10">
+        <div>
+          <div class="flex items-center gap-2 mb-4">
+            <div
+              class="w-9 h-9 rounded-lg flex items-center justify-center"
+              style="background: linear-gradient(135deg, #880e4f, #c2185b)"
+            >
+              <i class="fas fa-home text-white text-sm"></i>
+            </div>
+            <span
+              class="font-bold text-lg text-white"
+              style="font-family: 'Playfair Display', serif"
+              >Aashai Girls PG</span
+            >
+          </div>
+          <p class="text-sm leading-relaxed opacity-70">
+            Safe, comfortable, and affordable PG for girls in Shivaji Nagar,
+            Pune.
+          </p>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-4">Quick Links</h4>
+          <div class="flex flex-col gap-2 text-sm opacity-70">
+            <a href="index.html" class="hover:opacity-100">Home</a>
+            <a href="about.html" class="hover:opacity-100">About Us</a>
+            <a href="gallery.html" class="hover:opacity-100">Gallery</a>
+            <a href="testimonials.html" class="hover:opacity-100"
+              >Testimonials</a
+            >
+            <a href="contact.html" class="hover:opacity-100">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-4">Contact Info</h4>
+          <div class="flex flex-col gap-3 text-sm opacity-70">
+            <p>
+              <i class="fas fa-map-marker-alt mr-2" style="color: #c2185b"></i
+              >Rama Ganesh Apartments, Revenue Colony, Shivaji Nagar, Pune –
+              411005
+            </p>
+            <p>
+              <i class="fas fa-phone mr-2" style="color: #c2185b"></i>+91 XXXXX
+              XXXXX
+            </p>
+            <p>
+              <i class="fas fa-envelope mr-2" style="color: #c2185b"></i
+              >info@aashaipg.com
+            </p>
+          </div>
+        </div>
+      </div>
+      <div
+        class="border-t pt-6 text-center text-sm opacity-50"
+        style="border-color: rgba(255, 255, 255, 0.1)"
+      >
+        &copy; 2025 Aashai Girls PG. All Rights Reserved.
+      </div>
+    </footer>
+
+    <a
+      href="https://wa.me/91XXXXXXXXXX"
+      target="_blank"
+      class="whatsapp-float"
+      title="Chat on WhatsApp"
+    >
+      <i class="fab fa-whatsapp"></i>
+    </a>
+    <button
+      class="back-top"
+      id="backTop"
+      onclick="window.scrollTo({top:0,behavior:'smooth'})"
+    >
+      <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({ duration: 800, once: true, offset: 80 });
+      document.getElementById("menuBtn").addEventListener("click", () => {
+        document.getElementById("mobileMenu").classList.toggle("hidden");
+      });
+      window.addEventListener("scroll", () => {
+        document
+          .getElementById("backTop")
+          .classList.toggle("show", window.scrollY > 400);
+      });
+
+      // Form submission
+      document
+        .getElementById("enquiryForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          const btn = this.querySelector(".submit-btn");
+          btn.innerHTML =
+            '<i class="fas fa-spinner fa-spin mr-2"></i>Sending...';
+          btn.disabled = true;
+          setTimeout(() => {
+            this.style.display = "none";
+            document.getElementById("successMsg").style.display = "block";
+          }, 1500);
+        });
+    </script>
+  </body>
+</html>
